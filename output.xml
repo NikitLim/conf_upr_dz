@@ -1,0 +1,11 @@
+<?xml version="1.0" ?>
+<config>
+  <value>
+    <name>test</name>
+    <value>5</value>
+    <list>
+      <item>1</item>
+      <item>2</item>
+    </list>
+  </value>
+</config>
